@@ -2,9 +2,32 @@
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
-    <title>İlan Panosu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staj ve İş İlanı Panosu</title>
 </head>
 <body>
-    <h1>İlan Panosu</h1>
+    <header>
+        <h1>Staj ve İş İlanı Panosu</h1>
+        <nav aria-label="Bölümler">
+      <a href="#ilanlar-bolumu">İlanlar</a>
+      <a href="#basvuru-bolumu">Başvuru</a>
+    </nav>
+    </header>
+
+    <main>
+    <section id="ilanlar-bolumu">
+      <h2>İlanlar</h2>
+      <p id="durum" role="status"></p>
+      <ul id="ilanlar"></ul>
+    </section>
+
+    <section id="basvuru-bolumu">
+      <h2>Başvuru</h2>
+    </section>
+  </main>
+
+  <footer>
+    <p>Adınız Soyadınız · 2026</p>
+  </footer> 
 </body>
 </html>
