@@ -44,6 +44,26 @@ function ciz(liste) {
   else durum("veri", `${liste.length} ilan`);
 }
 
+function suz() {
+  const seciliAlan = $("#alan").value;
+  const aranan = $("#arama").value.trim().toLocaleLowerCase("tr");
+
+  const filtrelenmis = ilanlar.filter((ilan) => {
+    const alanUygun = !seciliAlan || ilan.alan === seciliAlan;
+
+    const pozisyon = (ilan.pozisyon ?? "").toLocaleLowerCase("tr");
+    const firma = (ilan.firma ?? "").toLocaleLowerCase("tr");
+    const aramaUygun = !aranan || pozisyon.includes(aranan) || firma.includes(aranan);
+
+    return alanUygun && aramaUygun;
+  });
+
+  ciz(filtrelenmis);
+}
+
+$("#alan").addEventListener("change", suz);
+$("#arama").addEventListener("input", suz);
+
 async function baslat() {
   durum("yukleniyor", "İlanlar yükleniyor…");
   try {
