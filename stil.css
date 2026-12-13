@@ -35,3 +35,23 @@ button {
 button:hover {
   background-color: var(--ana-koyu);
 }
+
+#ilanlar {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+#ilanlar > li {
+  padding: 1rem;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+}
+
+@media (min-width: 1200px) {
+  #ilanlar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
