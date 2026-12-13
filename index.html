@@ -23,6 +23,54 @@
 
     <section id="basvuru-bolumu">
       <h2>Başvuru</h2>
+      <form id="basvuru">
+        <div>
+          <label for="ad-soyad">Ad soyad</label>
+          <input type="text" id="ad-soyad" name="adSoyad" required>
+        </div>
+
+        <div>
+          <label for="eposta">E-posta</label>
+          <input type="email" id="eposta" name="eposta" required>
+        </div>
+
+        <div>
+          <label for="telefon">Cep telefonu</label>
+          <input
+            type="tel"
+            id="telefon"
+            name="telefon"
+            pattern="05[0-9]{9}"
+            inputmode="numeric"
+            title="05 ile başlayan 11 rakam girin (örnek: 05551234567)."
+            required
+          >
+        </div>
+
+        <div>
+          <label for="baglanti">GitHub ya da CV bağlantınız</label>
+          <input type="url" id="baglanti" name="baglanti" placeholder="https://github.com/kullanici" required>
+        </div>
+
+        <div>
+          <label for="ilgi-alani">İlgilendiğiniz alan</label>
+          <select id="ilgi-alani" name="ilgiAlani" required>
+            <option value="">Seçiniz</option>
+            <option value="Ön yüz">Ön yüz</option>
+            <option value="Arka uç">Arka uç</option>
+            <option value="Veri">Veri</option>
+            <option value="Sistem">Sistem</option>
+          </select>
+        </div>
+
+        <div>
+          <input type="checkbox" id="onay" name="onay" required>
+          <label for="onay">Bilgilerimin bu başvuru için kullanılmasını kabul ediyorum.</label>
+        </div>
+
+        <button type="submit">Başvuruyu Gönder</button>
+      </form>
+      <p id="basvuru-ileti" role="status"></p>
     </section>
   </main>
 
